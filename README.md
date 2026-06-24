@@ -44,6 +44,16 @@ Accuracy: 78.54%
 6. Model Evaluation
 7. Business Insights
 
+## Development Environment
+
+- Google Colab
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+
 ## Results
 
 Best Model: Logistic Regression
